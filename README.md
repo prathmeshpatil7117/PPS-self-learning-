@@ -6,7 +6,7 @@ debugging, and version control workflows.
 - **Student Name**:Prathmesh Anil Patil
 - **Roll Number**:129
 - **Course Name:** Programming Through Problem Solving (PPS)
-- Branch: CSE AIML
+- **Branch**: CSE AIML
 - **Academic Year:** 2026-2027
 ## 📁Repository Structure
 - `assignment1.c` - AI Coding Tutor & Error Debugging
