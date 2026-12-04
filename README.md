@@ -7,8 +7,7 @@ debugging, and version control workflows.
 - **Roll Number**:129
 - **Course Name:** Programming Through Problem Solving (PPS)
 - **Branch**: CSE AIML
-- **Academic Year:** 2026-2027
-- ** Github**:https://github.com/prathmeshpatil7117/PPS-self-learning-
+- **Academic Year:** 2026-2027 -**Github**:https://github.com/prathmeshpatil7117/PPS-self-learning-
 ## 📁Repository Structure
 - `assignment1.c` - AI Coding Tutor & Error Debugging
 - `assignment2.c` - Basic File I/O (Write & Read)
