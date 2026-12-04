@@ -3,8 +3,8 @@ Welcome to my repository for the **Programming Through Problem Solving (PPS)**
 coursework! This repository contains C programs covering file handling, AI-assisted 
 debugging, and version control workflows.
 ## 🧑‍🎓Student Details
-- **Student Name:Prathmesh Anil Patil
-- **Roll Number / PRN:129
+- **Student Name**:Prathmesh Anil Patil
+- **Roll Number**:129
 - **Course Name:** Programming Through Problem Solving (PPS)
 - Branch: CSE AIML
 - **Academic Year:** 2026-2027
