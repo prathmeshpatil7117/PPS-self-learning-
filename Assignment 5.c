@@ -48,3 +48,4 @@ int main() {
  }
  fclose(file); // Close the file again when finished
  return 0; // 0 = program finished successfully
+}
